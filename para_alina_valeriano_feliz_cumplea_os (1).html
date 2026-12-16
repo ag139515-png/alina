@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Alina Valeriano ✨ Edición de Gala — Feliz Cumpleaños</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tipografías Editoriales de Lujo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-obsidian: #080305;
+            --crimson-velvet: #a80028;
+            --crimson-bright: #e6194b;
+            --champagne-gold: #f3c669;
+            --champagne-light: #ffe29a;
+            --font-display: 'Cinzel', Georgia, serif;
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-obsidian);
+            color: #fff5f7;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        .font-display-luxury { font-family: var(--font-display); }
+        .font-serif-luxury { font-family: var(--font-serif); }
+
+        /* Fondo Atmosférico Obsidiana, Carmesí Aterciopelado y Oro */
+        .obsidian-royal-bg {
+            background:
+                radial-gradient(circle at 15% 12%, rgba(168, 0, 40, 0.34) 0%, transparent 45%),
+                radial-gradient(circle at 85% 22%, rgba(243, 198, 105, 0.14) 0%, transparent 42%),
+                radial-gradient(circle at 75% 82%, rgba(230, 25, 75, 0.25) 0%, transparent 50%),
+                radial-gradient(circle at 25% 75%, rgba(168, 0, 40, 0.22) 0%, transparent 48%),
+                #080305;
+        }
+
+        /* Texto con brillo metálico oro champán animado */
+        @keyframes goldShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .text-champagne-shimmer {
+            background: linear-gradient(115deg, #f3c669 0%, #ffe29a 25%, #ffffff 48%, #f3c669 72%, #d49b35 100%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: goldShimmer 5.5s ease-in-out infinite;
+        }
+
+        /* Paneles de Cristal Aterciopelado con Filigrana Dorada */
+        .velvet-glass {
+            background: linear-gradient(155deg, rgba(28, 7, 14, 0.78) 0%, rgba(11, 4, 7, 0.9) 100%);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(243, 198, 105, 0.26);
+            box-shadow:
+                0 28px 65px -15px rgba(0, 0, 0, 0.92),
+                0 0 40px -12px rgba(230, 25, 75, 0.28),
+                inset 0 1px 0 0 rgba(255, 226, 154, 0.22);
+        }
+
+        /* =====================================================================
+           PANTALLA DE APERTURA CINEMATOGRÁFICA + SELLO DE LACRE DORADO "A.V."
+           ===================================================================== */
+        #introCurtain {
+            transition: opacity 1.3s cubic-bezier(0.22, 1, 0.36, 1), transform 1.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 1.3s;
+        }
+        #introCurtain.unsealed {
+            opacity: 0;
+            transform: scale(1.08);
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        @keyframes waxPulse {
+            0%, 100% {
+                box-shadow:
+                    0 0 0 0 rgba(243, 198, 105, 0.55),
+                    0 15px 35px rgba(0, 0, 0, 0.8),
+                    inset 0 2px 6px rgba(255, 245, 210, 0.8),
+                    inset 0 -4px 8px rgba(138, 90, 16, 0.9);
+            }
+            50% {
+                box-shadow:
+                    0 0 0 18px rgba(243, 198, 105, 0),
+                    0 20px 45px rgba(230, 25, 75, 0.55),
+                    inset 0 2px 6px rgba(255, 245, 210, 0.9),
+                    inset 0 -4px 8px rgba(138, 90, 16, 0.9);
+            }
+        }
+
+        .wax-seal-btn {
+            background: radial-gradient(circle at 32% 28%, #ffe9ad 0%, #f3c669 38%, #c58b2a 78%, #8f5d12 100%);
+            animation: waxPulse 2.8s infinite ease-in-out;
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .wax-seal-btn:hover { transform: scale(1.07) rotate(-2deg); }
+        .wax-seal-btn:active { transform: scale(0.95); }
+
+        /* =====================================================================
+           TARJETAS 3D TILT + FLIP ("POR QUÉ ERES INCOMPARABLE")
+           ===================================================================== */
+        .luxury-card-wrapper {
+            perspective: 1200px;
+            height: 220px;
+            cursor: pointer;
+        }
+        .luxury-card-tilt {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.18s ease-out;
+            transform-style: preserve-3d;
+        }
+        .luxury-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+        }
+        .luxury-card-wrapper.flipped .luxury-card-inner {
+            transform: rotateY(180deg);
+        }
+        .luxury-card-face {
+            position: absolute;
+            inset: 0;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.35rem;
+            overflow: hidden;
+        }
+        .luxury-card-back {
+            transform: rotateY(180deg);
+            background: linear-gradient(145deg, rgba(168, 0, 40, 0.94) 0%, rgba(46, 5, 16, 0.97) 60%, rgba(25, 4, 10, 0.99) 100%);
+            border: 1.5px solid rgba(255, 226, 154, 0.65);
+            box-shadow: 0 20px 45px rgba(230, 25, 75, 0.35), inset 0 0 25px rgba(243, 198, 105, 0.18);
+        }
+
+        /* =====================================================================
+           PASTEL ESCULTÓRICO & VELAS VIVAS
+           ===================================================================== */
+        @keyframes cakeLevitate {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        .cake-float { animation: cakeLevitate 5s ease-in-out infinite; }
+
+        @keyframes flameDance {
+            0%, 100% { transform: scale(1, 1) rotate(-1.5deg); opacity: 0.96; }
+            25% { transform: scale(1.08, 0.93) rotate(2deg); opacity: 1; }
+            50% { transform: scale(0.94, 1.07) rotate(-2deg); opacity: 0.92; }
+            75% { transform: scale(1.05, 0.96) rotate(1.2deg); opacity: 1; }
+        }
+        .candle-flame {
+            transform-origin: bottom center;
+            animation: flameDance 1.25s infinite ease-in-out;
+            transition: opacity 0.45s ease, transform 0.45s ease;
+        }
+        .candle-flame.extinguished {
+            opacity: 0;
+            transform: scale(0.05) translateY(-12px);
+            animation: none;
+        }
+
+        @keyframes smokeDrift {
+            0% { opacity: 0; transform: translateY(0) scale(0.4); }
+            25% { opacity: 0.78; }
+            100% { opacity: 0; transform: translateY(-38px) scale(2.1) translateX(10px); }
+        }
+        .candle-smoke { opacity: 0; }
+        .candle-smoke.rising { animation: smokeDrift 2.6s ease-out forwards; }
+
+        /* =====================================================================
+           CARTA FINAL DE GALA & CLÍMAX
+           ===================================================================== */
+        .climax-banner {
+            transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .letter-line {
+            opacity: 0;
+            transform: translateY(14px);
+            transition: opacity 0.95s ease, transform 0.95s ease;
+        }
+        .letter-line.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Scrollbar elegante */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #080305; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(#a80028, #f3c669); border-radius: 99px; }
+    </style>
+</head>
+<body class="obsidian-royal-bg min-h-screen flex flex-col justify-between relative selection:bg-[#e6194b]/40 selection:text-[#ffe29a]">
+
+    <!-- LIENZO INTERACTIVO FULLSCREEN: Estrellas, Nebulosas, Corazones, Fuegos Artificiales y Lluvia de Rosas -->
+    <canvas id="galaxyRoseCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- =========================================================================
+         1. PANTALLA DE APERTURA CINEMATOGRÁFICA: SOBRE & SELLO DE LACRE DORADO "A.V."
+         ========================================================================= -->
+    <div id="introCurtain" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5 text-center bg-[#080305]/96 backdrop-blur-2xl">
+        <!-- Resplandores ambientales -->
+        <div class="absolute w-[22rem] h-[22rem] sm:w-[30rem] sm:h-[30rem] bg-[#a80028]/30 rounded-full blur-[110px] pointer-events-none"></div>
+        <div class="absolute w-72 h-72 bg-[#f3c669]/15 rounded-full blur-[95px] translate-y-16 pointer-events-none"></div>
+
+        <!-- Marco de Sobre de Gala -->
+        <div class="relative z-10 w-full max-w-lg mx-auto rounded-[2rem] p-7 sm:p-11 border border-[#f3c669]/35 bg-gradient-to-b from-[#1a060d]/90 via-[#0e0307]/95 to-[#080305]/98 shadow-[0_30px_90px_rgba(0,0,0,0.95),0_0_50px_rgba(168,0,40,0.3)]">
+            <!-- Esquinas ornamentales doradas -->
+            <div class="absolute top-3.5 left-3.5 w-6 h-6 border-t-2 border-l-2 border-[#f3c669]/60 rounded-tl-lg"></div>
+            <div class="absolute top-3.5 right-3.5 w-6 h-6 border-t-2 border-r-2 border-[#f3c669]/60 rounded-tr-lg"></div>
+            <div class="absolute bottom-3.5 left-3.5 w-6 h-6 border-b-2 border-l-2 border-[#f3c669]/60 rounded-bl-lg"></div>
+            <div class="absolute bottom-3.5 right-3.5 w-6 h-6 border-b-2 border-r-2 border-[#f3c669]/60 rounded-br-lg"></div>
+
+            <span class="inline-block text-[10px] sm:text-xs tracking-[0.3em] uppercase text-[#f3c669] mb-3">
+                ✦ Invitación Privada de Cumpleaños ✦
+            </span>
+
+            <h1 class="font-display-luxury text-3xl sm:text-4xl font-bold text-champagne-shimmer tracking-wider mb-4">
+                ALINA VALERIANO
+            </h1>
+
+            <p class="font-serif-luxury italic text-xl sm:text-2xl text-rose-100/90 leading-relaxed mb-8 px-2">
+                “Hay personas que cumplen años, y hay mujeres como tú que convierten cualquier día en un acontecimiento.”
+            </p>
+
+            <!-- Sello de Lacre Dorado Interactivo "A.V." -->
+            <div class="flex flex-col items-center">
+                <button id="unsealEnvelopeBtn" type="button" aria-label="Abrir sello de lacre A.V."
+                    class="wax-seal-btn relative w-28 h-28 sm:w-32 sm:h-32 rounded-full flex items-center justify-center cursor-pointer border-4 border-[#ffe29a]/70 group">
+                    <!-- Anillo interior grabado -->
+                    <span class="absolute inset-2 rounded-full border border-[#5c3906]/45"></span>
+                    <span class="absolute inset-3 rounded-full border border-dashed border-[#5c3906]/35"></span>
+                    <span class="font-display-luxury text-3xl sm:text-4xl font-extrabold text-[#2b1702] tracking-widest drop-shadow-[0_1px_1px_rgba(255,245,210,0.85)] group-hover:scale-105 transition-transform">
+                        A.V.
+                    </span>
+                </button>
+
+                <span class="mt-5 text-xs sm:text-sm font-medium tracking-[0.18em] uppercase text-[#ffe29a] animate-pulse">
+                    Toca el sello dorado para abrir
+                </span>
+                <span class="mt-1.5 text-[11px] text-rose-200/55">
+                    Activa el sonido para la experiencia musical completa 🎼
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         BARRA SUPERIOR DE GALA
+         ========================================================================= -->
+    <header class="relative z-20 w-full max-w-4xl mx-auto px-4 pt-4 sm:pt-6 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 text-[11px] sm:text-xs text-[#ffe29a]/90 bg-[#1a060d]/75 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#f3c669]/25">
+            <span class="inline-block w-2 h-2 rounded-full bg-[#e6194b] animate-ping"></span>
+            <span>Toca cualquier parte del cielo para lanzar rosas y corazones</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <button id="audioToggleBtn" type="button"
+                class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#1a060d]/80 hover:bg-[#2b0914] active:scale-95 transition-all border border-[#f3c669]/30 text-[#ffe29a] shadow-lg cursor-pointer">
+                <span id="audioIcon">🎼</span>
+                <span id="audioLabel">Melodía</span>
+            </button>
+
+            <button id="openCustomModalBtn" type="button"
+                class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium bg-gradient-to-r from-[#a80028]/80 to-[#75001c]/80 hover:brightness-110 active:scale-95 transition-all border border-[#f3c669]/35 text-[#ffe29a] shadow-lg cursor-pointer">
+                <span>✍️</span>
+                <span class="hidden sm:inline">Personalizar firma / Compartir</span>
+                <span class="sm:hidden">Firma</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Notificación Flotante Toast -->
+    <div id="toastBanner" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-2">
+        <div class="bg-[#18050b]/95 backdrop-blur-xl border border-[#f3c669]/50 text-[#ffe29a] px-5 py-2.5 rounded-full shadow-[0_10px_35px_rgba(0,0,0,0.85)] text-xs sm:text-sm flex items-center gap-2.5 whitespace-nowrap">
+            <span id="toastEmoji">🌹</span>
+            <span id="toastText">¡Lluvia de rosas activada para Alina!</span>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         CONTENIDO PRINCIPAL
+         ========================================================================= -->
+    <main class="relative z-10 w-full max-w-4xl mx-auto px-4 py-6 sm:py-10 space-y-12">
+
+        <!-- 2. HERO PRINCIPAL MONUMENTAL -->
+        <section class="velvet-glass rounded-[2rem] p-7 sm:p-12 text-center relative overflow-hidden">
+            <div class="absolute -top-28 left-1/2 -translate-x-1/2 w-[26rem] h-56 bg-[#e6194b]/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 right-10 w-64 h-44 bg-[#f3c669]/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#a80028]/25 border border-[#f3c669]/35 text-[#ffe29a] text-[11px] sm:text-xs tracking-[0.26em] uppercase mb-5">
+                <span>✦</span>
+                <span>Feliz Vuelta al Sol</span>
+                <span>✦</span>
+            </div>
+
+            <h2 class="font-display-luxury text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-wide leading-[1.08] text-champagne-shimmer drop-shadow-[0_6px_28px_rgba(230,25,75,0.45)]">
+                ALINA<br class="sm:hidden"> VALERIANO
+            </h2>
+
+            <p class="font-serif-luxury italic text-2xl sm:text-3xl text-rose-100/95 mt-4 max-w-2xl mx-auto leading-snug">
+                “Hoy el universo entero debería detenerse un segundo solo para aplaudir la mujer extraordinaria que eres.”
+            </p>
+
+            <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <button id="heroFlowerShowerBtn" type="button"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold tracking-wide text-[#1f060c] bg-gradient-to-r from-[#f3c669] via-[#ffe29a] to-[#f3c669] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_30px_rgba(243,198,105,0.45)] cursor-pointer">
+                    <span>🌹</span>
+                    <span>Lluvia de flores para Alina</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. GALERÍA DE "POR QUÉ ERES INCOMPARABLE" (6 TARJETAS 3D TILT + FLIP) -->
+        <section class="space-y-6">
+            <div class="text-center max-w-xl mx-auto px-2">
+                <span class="text-[11px] uppercase tracking-[0.28em] text-[#f3c669] block mb-1.5">✦ Tributos a tu esencia ✦</span>
+                <h3 class="font-display-luxury text-2xl sm:text-4xl font-bold text-champagne-shimmer">
+                    Por Qué Eres Incomparable
+                </h3>
+                <p class="text-xs sm:text-sm text-rose-200/75 mt-2">
+                    Toca cada tarjeta para descubrir una verdad sobre ti y liberar una ráfaga de pétalos
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Tarjeta 1 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">👑</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">01 • Aura</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">Tu Presencia y Magnetismo</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “Tienes ese magnetismo natural que no se finge ni se compra: entras a un lugar y automáticamente cambias la energía de todo.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">😉</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">02 • Encanto</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">Esa Sonrisa y Mirada que Desarman</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “Tu sonrisa y ese guiño pícaro tienen el poder de desarmar cualquier mal día y quedarse grabados en la memoria.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">💃</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">03 • Presencia</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">Tu Estilo Inconfundible en Rojo</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “El rojo no te viste a ti; tú le das vida al rojo. Con tus rizos y esa seguridad, pareces salida de una película.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">💎</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">04 • Esencia</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">Tu Autenticidad Sin Filtros</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “En un mundo lleno de copias, lo más atractivo de ti es que eres 100% genuina, libre, intensa y fiel a quien eres.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 5 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">🔥</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">05 • Vibra</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">La Energía que Contagias</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “Tu fuerza, tu carisma y esa chispa tuya inspiran y hacen que cualquiera quiera quedarse cerca de tu mundo.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 6 -->
+                <div class="luxury-card-wrapper" onclick="handleCardFlip(this)">
+                    <div class="luxury-card-tilt">
+                        <div class="luxury-card-inner">
+                            <div class="luxury-card-face velvet-glass p-6 flex flex-col items-center justify-center text-center border border-[#f3c669]/30">
+                                <span class="text-3xl mb-3">✨</span>
+                                <span class="text-[10px] uppercase tracking-[0.25em] text-[#f3c669]/80 mb-1">06 • Huella</span>
+                                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">Lo Inolvidable que Eres</h4>
+                                <span class="mt-4 text-[11px] text-rose-200/60 border-b border-[#f3c669]/30 pb-0.5">Toca para abrir</span>
+                            </div>
+                            <div class="luxury-card-face luxury-card-back p-6 flex flex-col items-center justify-center text-center">
+                                <p class="font-serif-luxury italic text-xl sm:text-2xl text-[#ffe29a] leading-snug">
+                                    “Hay mujeres que se conocen y se olvidan, y estás tú, Alina: imposible de pasar por alto y imposible de olvidar.”
+                                </p>
+                                <span class="mt-3 text-xs text-[#f3c669]">✦ 🌹 ✦</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PASTEL ESCULTÓRICO DE TRES NIVELES NEGRO Y ORO CON ROSAS ROJAS Y VELAS VIVAS -->
+        <section class="velvet-glass rounded-[2rem] p-7 sm:p-11 text-center relative overflow-hidden">
+            <span class="text-[11px] uppercase tracking-[0.28em] text-[#f3c669] block mb-1">✦ El Ritual del Deseo ✦</span>
+            <h3 class="font-display-luxury text-2xl sm:text-3xl font-bold text-[#ffe29a]">
+                Un Deseo a la Altura de Ti
+            </h3>
+            <p class="text-xs sm:text-sm text-rose-200/75 mt-1.5 max-w-md mx-auto">
+                Cierra los ojos, pide lo que más anhele tu corazón este año y apaga las velas para desatar tu gran final.
+            </p>
+
+            <!-- SVG Escultórico de 3 Niveles: Negro Obsidiana, Oro Champán y Rosas Carmesí -->
+            <div class="relative w-64 h-64 sm:w-72 sm:h-72 mx-auto my-3 flex items-center justify-center cake-float">
+                <svg viewBox="0 0 280 275" class="w-full h-full drop-shadow-[0_18px_36px_rgba(230,25,75,0.4)]">
+                    <defs>
+                        <linearGradient id="obsidianTier" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#290a14"/>
+                            <stop offset="50%" stop-color="#120408"/>
+                            <stop offset="100%" stop-color="#050103"/>
+                        </linearGradient>
+                        <linearGradient id="champagneFoil" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#c58b2a"/>
+                            <stop offset="35%" stop-color="#ffe29a"/>
+                            <stop offset="65%" stop-color="#f3c669"/>
+                            <stop offset="100%" stop-color="#9e6b19"/>
+                        </linearGradient>
+                        <radialGradient id="candleAura" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#fffbeb" stop-opacity="1"/>
+                            <stop offset="45%" stop-color="#f3c669" stop-opacity="0.55"/>
+                            <stop offset="100%" stop-color="#e6194b" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+
+                    <!-- Pedestal de Cristal y Oro -->
+                    <path d="M 118 242 L 162 242 L 174 260 L 106 260 Z" fill="url(#champagneFoil)" opacity="0.85"/>
+                    <ellipse cx="140" cy="260" rx="48" ry="6" fill="#ffe29a" opacity="0.7"/>
+                    <ellipse cx="140" cy="240" rx="112" ry="15" fill="rgba(243, 198, 105, 0.16)" stroke="url(#champagneFoil)" stroke-width="2"/>
+
+                    <!-- NIVEL 1 (Base Amplia) -->
+                    <path d="M 48 186 L 48 232 C 48 243, 232 243, 232 232 L 232 186 Z" fill="url(#obsidianTier)" stroke="rgba(243,198,105,0.45)" stroke-width="1.2"/>
+                    <ellipse cx="140" cy="186" rx="92" ry="14" fill="#1f070f" stroke="url(#champagneFoil)" stroke-width="1.2"/>
+                    <!-- Cinta dorada base -->
+                    <path d="M 48 225 C 48 236, 232 236, 232 225" fill="none" stroke="url(#champagneFoil)" stroke-width="3.5"/>
+                    <!-- Filigrana de goteo dorado -->
+                    <path d="M 48 186 C 52 200, 68 205, 76 194 C 86 208, 104 206, 114 195 C 126 212, 152 212, 164 195 C 175 206, 194 208, 204 194 C 212 204, 228 200, 232 186" fill="none" stroke="url(#champagneFoil)" stroke-width="2.5"/>
+
+                    <!-- NIVEL 2 (Medio) -->
+                    <path d="M 72 136 L 72 180 C 72 189, 208 189, 208 180 L 208 136 Z" fill="url(#obsidianTier)" stroke="rgba(243,198,105,0.45)" stroke-width="1.2"/>
+                    <ellipse cx="140" cy="136" rx="68" ry="11" fill="#260913" stroke="url(#champagneFoil)" stroke-width="1.2"/>
+                    <path d="M 72 174 C 72 183, 208 183, 208 174" fill="none" stroke="url(#champagneFoil)" stroke-width="3"/>
+
+                    <!-- NIVEL 3 (Superior) -->
+                    <path d="M 96 92 L 96 131 C 96 138, 184 138, 184 131 L 184 92 Z" fill="url(#obsidianTier)" stroke="rgba(243,198,105,0.5)" stroke-width="1.2"/>
+                    <ellipse cx="140" cy="92" rx="44" ry="8.5" fill="#2e0b17" stroke="url(#champagneFoil)" stroke-width="1.3"/>
+                    <path d="M 96 126 C 96 133, 184 133, 184 126" fill="none" stroke="url(#champagneFoil)" stroke-width="2.5"/>
+
+                    <!-- ROSAS CARMESÍ ESCULPIDAS SOBRE EL PASTEL -->
+                    <!-- Rosa Izquierda Nivel 1 -->
+                    <g transform="translate(68, 184)">
+                        <circle cx="0" cy="0" r="11" fill="#8f0022"/>
+                        <circle cx="-2" cy="-2" r="7.5" fill="#e6194b"/>
+                        <path d="M -4 -1 C -1 -5, 5 -4, 4 1 C 3 5, -3 5, -4 -1 Z" fill="#ff4d79"/>
+                    </g>
+                    <!-- Rosa Derecha Nivel 1 -->
+                    <g transform="translate(212, 184)">
+                        <circle cx="0" cy="0" r="11" fill="#8f0022"/>
+                        <circle cx="2" cy="-2" r="7.5" fill="#e6194b"/>
+                        <path d="M -4 -1 C -1 -5, 5 -4, 4 1 C 3 5, -3 5, -4 -1 Z" fill="#ff4d79"/>
+                    </g>
+                    <!-- Ramo de 3 Rosas Nivel 2 -->
+                    <g transform="translate(140, 182)">
+                        <circle cx="-13" cy="2" r="9.5" fill="#9e0026"/>
+                        <circle cx="-13" cy="1" r="6" fill="#e6194b"/>
+                        <circle cx="13" cy="2" r="9.5" fill="#9e0026"/>
+                        <circle cx="13" cy="1" r="6" fill="#e6194b"/>
+                        <circle cx="0" cy="0" r="12" fill="#7a001d"/>
+                        <circle cx="0" cy="-1" r="8" fill="#e6194b"/>
+                        <path d="M -4 -2 C 0 -6, 5 -4, 4 1 C 2 5, -3 4, -4 -2 Z" fill="#ff7597"/>
+                    </g>
+                    <!-- Rosas Nivel 3 -->
+                    <g transform="translate(104, 132)">
+                        <circle cx="0" cy="0" r="8.5" fill="#a80028"/>
+                        <circle cx="0" cy="-1" r="5.5" fill="#e6194b"/>
+                    </g>
+                    <g transform="translate(176, 132)">
+                        <circle cx="0" cy="0" r="8.5" fill="#a80028"/>
+                        <circle cx="0" cy="-1" r="5.5" fill="#e6194b"/>
+                    </g>
+
+                    <!-- 3 VELAS DORADAS CON LLAMAS VIVAS -->
+                    <!-- Vela Izquierda -->
+                    <g transform="translate(115, 58)">
+                        <rect x="-3" y="0" width="6" height="32" rx="2.5" fill="url(#champagneFoil)"/>
+                        <line x1="0" y1="0" x2="0" y2="-4" stroke="#ffe29a" stroke-width="1.4"/>
+                        <circle class="candle-flame" cx="0" cy="-13" r="15" fill="url(#candleAura)"/>
+                        <path class="candle-flame" d="M 0 -23 C 5 -15, 5 -7, 0 -5 C -5 -7, -5 -15, 0 -23 Z" fill="#f3c669"/>
+                        <path class="candle-flame" d="M 0 -18 C 2.5 -13, 2.5 -8, 0 -6.5 C -2.5 -8, -2.5 -13, 0 -18 Z" fill="#ffffff"/>
+                        <circle class="candle-smoke" cx="0" cy="-10" r="4.5" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- Vela Central -->
+                    <g transform="translate(140, 48)">
+                        <rect x="-3.5" y="0" width="7" height="40" rx="3" fill="url(#champagneFoil)"/>
+                        <line x1="0" y1="0" x2="0" y2="-5" stroke="#ffe29a" stroke-width="1.5"/>
+                        <circle class="candle-flame" cx="0" cy="-15" r="18" fill="url(#candleAura)"/>
+                        <path class="candle-flame" d="M 0 -27 C 6 -18, 6 -8, 0 -6 C -6 -8, -6 -18, 0 -27 Z" fill="#f3c669"/>
+                        <path class="candle-flame" d="M 0 -21 C 3 -14, 3 -9, 0 -7.5 C -3 -9, -3 -14, 0 -21 Z" fill="#ffffff"/>
+                        <circle class="candle-smoke" cx="0" cy="-12" r="5" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- Vela Derecha -->
+                    <g transform="translate(165, 58)">
+                        <rect x="-3" y="0" width="6" height="32" rx="2.5" fill="url(#champagneFoil)"/>
+                        <line x1="0" y1="0" x2="0" y2="-4" stroke="#ffe29a" stroke-width="1.4"/>
+                        <circle class="candle-flame" cx="0" cy="-13" r="15" fill="url(#candleAura)"/>
+                        <path class="candle-flame" d="M 0 -23 C 5 -15, 5 -7, 0 -5 C -5 -7, -5 -15, 0 -23 Z" fill="#f3c669"/>
+                        <path class="candle-flame" d="M 0 -18 C 2.5 -13, 2.5 -8, 0 -6.5 C -2.5 -8, -2.5 -13, 0 -18 Z" fill="#ffffff"/>
+                        <circle class="candle-smoke" cx="0" cy="-10" r="4.5" fill="#e2e8f0"/>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Botón Principal del Ritual -->
+            <div class="mt-2 flex flex-col items-center gap-2.5">
+                <button id="blowCandlesBtn" type="button"
+                    class="group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-semibold text-sm sm:text-base text-[#ffe29a] bg-gradient-to-r from-[#a80028] via-[#e6194b] to-[#a80028] hover:brightness-115 active:scale-95 transition-all duration-300 border border-[#f3c669]/55 shadow-[0_0_35px_rgba(230,25,75,0.6)] cursor-pointer">
+                    <span id="blowBtnIcon" class="text-xl transition-transform group-hover:scale-125">🌬️</span>
+                    <span id="blowBtnLabel">Pide un deseo y sopla las velas</span>
+                </button>
+                <span id="candleSubtext" class="text-xs text-[#f3c669]/80">
+                    Al apagarlas comienza tu espectáculo final ✨
+                </span>
+            </div>
+        </section>
+
+        <!-- 5. GRAN FINAL — DECLARACIÓN DE GALA Y LLUVIA APOTEÓSICA ("EL CLÍMAX") -->
+        <section id="grandFinaleSection" class="velvet-glass rounded-[2rem] p-7 sm:p-12 relative overflow-hidden border-2 border-[#f3c669]/45">
+            <!-- Ornamentos interiores -->
+            <div class="absolute top-4 left-4 w-7 h-7 border-t-2 border-l-2 border-[#f3c669]/65 rounded-tl-lg pointer-events-none"></div>
+            <div class="absolute top-4 right-4 w-7 h-7 border-t-2 border-r-2 border-[#f3c669]/65 rounded-tr-lg pointer-events-none"></div>
+            <div class="absolute bottom-4 left-4 w-7 h-7 border-b-2 border-l-2 border-[#f3c669]/65 rounded-bl-lg pointer-events-none"></div>
+            <div class="absolute bottom-4 right-4 w-7 h-7 border-b-2 border-r-2 border-[#f3c669]/65 rounded-br-lg pointer-events-none"></div>
+
+            <!-- Banner del Clímax -->
+            <div id="climaxHeader" class="text-center border-b border-[#f3c669]/25 pb-6 mb-7">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f3c669]/15 border border-[#f3c669]/40 text-[#ffe29a] text-[10px] sm:text-xs tracking-[0.25em] uppercase mb-3">
+                    <span>🌹</span>
+                    <span>Sello de Autenticidad • Para Ti</span>
+                    <span>🌹</span>
+                </div>
+                <h3 class="font-display-luxury text-2xl sm:text-4xl font-bold text-champagne-shimmer">
+                    Todas las Flores del Mundo Para Ti, Alina
+                </h3>
+            </div>
+
+            <!-- Carta Larga, Profunda y Magnética -->
+            <div class="font-serif-luxury text-xl sm:text-2xl leading-[1.7] text-rose-50/95 space-y-5">
+                <p class="letter-line">
+                    Alina, hoy no quería conformarme con un mensaje pasajero ni con palabras repetidas. Quería construir un rincón entero solo para ti, porque cuando una mujer tiene tu presencia, tu luz y esa forma tan tuya de marcar la diferencia, merece que la celebren a lo grande.
+                </p>
+                <p class="letter-line">
+                    Admiro todo lo que proyectas: esa seguridad con la que pisas, la elegancia natural con la que llevas tus rizos y ese rojo que parece hecho a tu medida, pero sobre todo admiro la autenticidad con la que vives. Tienes una energía magnética de esas que no se encuentran dos veces en la vida.
+                </p>
+                <p class="letter-line">
+                    Si pudiera llenarte este día de rosas rojas de verdad, cada pétalo llevaría un deseo distinto para este nuevo año de tu vida: que nunca te falten motivos para soltar esa sonrisa que desarma, que cada proyecto que toques se convierta en oro, que la vida te sorprenda con momentos inolvidables y que jamás olvides lo valiosa, única e impresionante que eres.
+                </p>
+                <p class="letter-line text-[#ffe29a] italic">
+                    Disfruta tu día como la reina que eres, Alina Valeriano. Hoy el mundo celebra que existes.
+                </p>
+            </div>
+
+            <!-- Firma Editable con un Clic + Botón Final de Lluvia de Flores -->
+            <div class="mt-9 pt-6 border-t border-[#f3c669]/25 flex flex-col sm:flex-row items-center justify-between gap-5">
+                <div class="text-center sm:text-left">
+                    <button id="inlineSignatureTrigger" type="button" title="Haz clic para personalizar tu firma"
+                        class="group text-left inline-flex flex-col cursor-pointer">
+                        <span class="font-serif-luxury italic text-xl sm:text-2xl text-[#f3c669] group-hover:text-[#ffe29a] transition-colors">
+                            — <span id="signatureDisplay">De alguien que admira cada detalle de ti</span> ✨
+                        </span>
+                        <span class="text-[10px] text-rose-200/45 group-hover:text-[#f3c669]/80 transition-colors mt-0.5">
+                            (Toca la firma si deseas escribir tu nombre antes de enviarlo)
+                        </span>
+                    </button>
+                </div>
+
+                <button id="climaxRoseStormBtn" type="button"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full font-semibold text-sm text-[#1c050b] bg-gradient-to-r from-[#f3c669] via-[#ffe29a] to-[#f3c669] hover:brightness-110 active:scale-95 transition-all duration-300 shadow-[0_0_35px_rgba(243,198,105,0.5)] cursor-pointer">
+                    <span>💐</span>
+                    <span>Desatar lluvia de rosas y fuegos</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 text-center pb-8 px-4 text-xs text-[#f3c669]/55 tracking-wider">
+        <p>EDICIÓN DE GALA • ALINA VALERIANO ✦ FELIZ CUMPLEAÑOS</p>
+    </footer>
+
+    <!-- =========================================================================
+         MODAL DISCRETO PARA PERSONALIZAR FIRMA Y DESCARGAR / COPIAR EL ARCHIVO
+         ========================================================================= -->
+    <div id="customModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-lg">
+        <div class="velvet-glass w-full max-w-md rounded-3xl p-6 sm:p-8 border border-[#f3c669]/45 relative">
+            <div class="flex items-center justify-between mb-4">
+                <h4 class="font-display-luxury text-lg sm:text-xl font-bold text-[#ffe29a]">
+                    Personalizar Firma & Compartir
+                </h4>
+                <button id="closeCustomModalBtn" type="button" class="text-rose-200/70 hover:text-white text-xl leading-none px-2 cursor-pointer">✕</button>
+            </div>
+
+            <p class="text-xs text-rose-200/75 mb-4 leading-relaxed">
+                Escribe cómo quieres firmar al final de la carta de Alina y luego descarga el archivo HTML listo para enviárselo por WhatsApp o subirlo a un enlace.
+            </p>
+
+            <label class="block text-xs uppercase tracking-wider text-[#f3c669] mb-1.5">Tu firma:</label>
+            <input id="signatureInput" type="text" maxlength="65"
+                value="De alguien que admira cada detalle de ti"
+                placeholder="Ej: Con cariño, Carlos"
+                class="w-full px-4 py-3 rounded-xl bg-[#080305] border border-[#f3c669]/40 text-rose-50 text-sm focus:outline-none focus:border-[#ffe29a] mb-5" />
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button id="saveSignatureBtn" type="button"
+                    class="flex-1 py-3 px-4 rounded-xl font-semibold text-xs sm:text-sm text-[#1c050b] bg-gradient-to-r from-[#f3c669] to-[#ffe29a] hover:brightness-110 transition-all cursor-pointer">
+                    Guardar firma
+                </button>
+                <button id="downloadHtmlBtn" type="button"
+                    class="flex-1 py-3 px-4 rounded-xl font-semibold text-xs sm:text-sm text-[#ffe29a] bg-[#a80028] hover:bg-[#c70030] border border-[#f3c669]/40 transition-all cursor-pointer">
+                    ⬇️ Descargar para Alina
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * ============================================================================
+         * 1. COMPOSICIÓN MUSICAL ROMÁNTICA ORIGINAL (WEB AUDIO API)
+         * Pad cálido de piano eléctrico + arpegio de "Cumpleaños Feliz" estilo caja de música
+         * ============================================================================
+         */
+        class RomanticGalaAudio {
+            constructor() {
+                this.ctx = null;
+                this.isPlaying = false;
+                this.timers = [];
+                this.master = null;
+            }
+
+            init() {
+                if (!this.ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AudioCtx();
+                    this.master = this.ctx.createGain();
+                    this.master.gain.value = 0.24;
+                    this.master.connect(this.ctx.destination);
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+
+            // Nota cristalina de celesta / piano romántico
+            playCelesta(freq, duration = 1.8, delay = 0, volume = 0.24) {
+                if (!this.ctx || !this.isPlaying) return;
+                const now = this.ctx.currentTime + delay;
+
+                const osc1 = this.ctx.createOscillator();
+                const osc2 = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                const subGain = this.ctx.createGain();
+
+                osc1.type = 'sine';
+                osc1.frequency.setValueAtTime(freq, now);
+
+                osc2.type = 'triangle';
+                osc2.frequency.setValueAtTime(freq * 2, now);
+                subGain.gain.value = 0.07;
+
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.exponentialRampToValueAtTime(volume, now + 0.05);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc1.connect(gain);
+                osc2.connect(subGain);
+                subGain.connect(gain);
+                gain.connect(this.master);
+
+                osc1.start(now);
+                osc2.start(now);
+                osc1.stop(now + duration + 0.05);
+                osc2.stop(now + duration + 0.05);
+            }
+
+            // Acorde de pad aterciopelado de fondo
+            playWarmPad(freqs, duration = 4.5, volume = 0.07) {
+                if (!this.ctx || !this.isPlaying) return;
+                const now = this.ctx.currentTime;
+                freqs.forEach(f => {
+                    const osc = this.ctx.createOscillator();
+                    const gain = this.ctx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(f, now);
+
+                    gain.gain.setValueAtTime(0.0001, now);
+                    gain.gain.linearRampToValueAtTime(volume, now + 1.1);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                    osc.connect(gain);
+                    gain.connect(this.master);
+                    osc.start(now);
+                    osc.stop(now + duration + 0.1);
+                });
+            }
+
+            start() {
+                this.init();
+                this.stop();
+                this.isPlaying = true;
+
+                const C4 = 261.63, D4 = 293.66, E4 = 329.63, F4 = 349.23,
+                      G4 = 392.00, A4 = 440.00, Bb4 = 466.16, C5 = 523.25;
+
+                // Melodía elegante en tempo lento y expresivo
+                const notes = [
+                    { f: C4, d: 0.55, t: 0.0, pad: [174.61, 220.00, 261.63] }, // Fmaj
+                    { f: C4, d: 0.55, t: 0.55 },
+                    { f: D4, d: 1.1,  t: 1.1 },
+                    { f: C4, d: 1.1,  t: 2.2 },
+                    { f: F4, d: 1.1,  t: 3.3, pad: [130.81, 196.00, 261.63] }, // C
+                    { f: E4, d: 2.0,  t: 4.4 },
+
+                    { f: C4, d: 0.55, t: 6.6 },
+                    { f: C4, d: 0.55, t: 7.15 },
+                    { f: D4, d: 1.1,  t: 7.7 },
+                    { f: C4, d: 1.1,  t: 8.8 },
+                    { f: G4, d: 1.1,  t: 9.9, pad: [174.61, 220.00, 349.23] }, // F
+                    { f: F4, d: 2.0,  t: 11.0 },
+
+                    { f: C4, d: 0.55, t: 13.2 },
+                    { f: C4, d: 0.55, t: 13.75 },
+                    { f: C5, d: 1.1,  t: 14.3, pad: [233.08, 293.66, 349.23] }, // Bbmaj
+                    { f: A4, d: 1.1,  t: 15.4 },
+                    { f: F4, d: 1.1,  t: 16.5 },
+                    { f: E4, d: 1.1,  t: 17.6 },
+                    { f: D4, d: 1.9,  t: 18.7 },
+
+                    { f: Bb4, d: 0.55, t: 20.8 },
+                    { f: Bb4, d: 0.55, t: 21.35 },
+                    { f: A4,  d: 1.1,  t: 21.9, pad: [174.61, 261.63, 349.23] },
+                    { f: F4,  d: 1.1,  t: 23.0 },
+                    { f: G4,  d: 1.1,  t: 24.1 },
+                    { f: F4,  d: 2.8,  t: 25.2 }
+                ];
+
+                const schedule = () => {
+                    if (!this.isPlaying) return;
+                    notes.forEach(n => {
+                        const id = setTimeout(() => {
+                            if (!this.isPlaying) return;
+                            this.playCelesta(n.f, n.d * 1.55, 0, 0.23);
+                            if (n.pad) this.playWarmPad(n.pad, 5.5, 0.065);
+                        }, n.t * 1000);
+                        this.timers.push(id);
+                    });
+
+                    const loopId = setTimeout(schedule, 29000);
+                    this.timers.push(loopId);
+                };
+
+                schedule();
+            }
+
+            stop() {
+                this.isPlaying = false;
+                this.timers.forEach(id => clearTimeout(id));
+                this.timers = [];
+            }
+
+            playSparkleChime() {
+                if (!this.isPlaying) return;
+                [523.25, 659.25, 783.99, 1046.50, 1318.51, 1567.98].forEach((f, idx) => {
+                    this.playCelesta(f, 1.2, idx * 0.055, 0.14);
+                });
+            }
+        }
+
+        const galaAudio = new RomanticGalaAudio();
+
+        /**
+         * ============================================================================
+         * 2. MOTOR GRÁFICO DE GALA (CANVAS 60FPS):
+         * Estrellas, Constelaciones, Fuegos Artificiales (Corazón & Corona Dorada),
+         * Pétalos de Rosa Carmesí con Rotación 3D y Rosas Completas en Lluvia
+         * ============================================================================
+         */
+        const canvas = document.getElementById('galaxyRoseCanvas');
+        const ctx = canvas.getContext('2d');
+        let W, H;
+        let stars = [];
+        let shootingStars = [];
+        let fireworkParticles = [];
+        let fallingRosesAndPetals = [];
+        let continuousStormActive = false;
+        let pointer = { x: null, y: null };
+
+        function resizeCanvas() {
+            W = canvas.width = window.innerWidth;
+            H = canvas.height = window.innerHeight;
+            createStarfield();
+        }
+
+        function createStarfield() {
+            stars = [];
+            const total = Math.min(Math.floor((W * H) / 6200), 220);
+            for (let i = 0; i < total; i++) {
+                stars.push({
+                    x: Math.random() * W,
+                    y: Math.random() * H,
+                    r: Math.random() * 1.7 + 0.35,
+                    phase: Math.random() * Math.PI * 2,
+                    speed: Math.random() * 0.016 + 0.004,
+                    gold: Math.random() > 0.58
+                });
+            }
+        }
+
+        // Fuego artificial en forma de Corazón Carmesí & Oro
+        function spawnHeartFirework(cx, cy, scale = 1) {
+            const colors = ['#e6194b', '#a80028', '#ff4d79', '#ffe29a', '#f3c669', '#ffffff'];
+            const count = 72;
+            for (let i = 0; i < count; i++) {
+                const t = (Math.PI * 2 * i) / count;
+                const hx = 16 * Math.pow(Math.sin(t), 3);
+                const hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+                const vScale = (Math.random() * 0.1 + 0.24) * scale;
+
+                fireworkParticles.push({
+                    x: cx,
+                    y: cy,
+                    vx: hx * vScale,
+                    vy: hy * vScale,
+                    alpha: 1,
+                    decay: Math.random() * 0.012 + 0.01,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    size: Math.random() * 2.6 + 1.4
+                });
+            }
+        }
+
+        // Fuego artificial en forma de Corona Dorada
+        function spawnGoldenCrownFirework(cx, cy, scale = 1) {
+            const crownPoints = [
+                [-14, 6], [-18, -10], [-7, -2], [0, -16], [7, -2], [18, -10], [14, 6],
+                [-10, 6], [-5, 6], [0, 6], [5, 6], [10, 6],
+                [-12, -4], [-3, -9], [3, -9], [12, -4]
+            ];
+            crownPoints.forEach(([px, py]) => {
+                for (let j = 0; j < 3; j++) {
+                    fireworkParticles.push({
+                        x: cx,
+                        y: cy,
+                        vx: (px + (Math.random() - 0.5) * 2) * 0.26 * scale,
+                        vy: (py + (Math.random() - 0.5) * 2) * 0.26 * scale,
+                        alpha: 1,
+                        decay: 0.011,
+                        color: j === 0 ? '#ffffff' : '#ffe29a',
+                        size: Math.random() * 2.8 + 1.6
+                    });
+                }
+            });
+        }
+
+        // Ráfaga radial de pétalos desde un punto (por ejemplo al abrir tarjeta)
+        function spawnPetalBurst(cx, cy, count = 26) {
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = Math.random() * 5 + 2;
+                fallingRosesAndPetals.push({
+                    x: cx,
+                    y: cy,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 2,
+                    gravity: 0.06,
+                    size: Math.random() * 10 + 7,
+                    rot: Math.random() * Math.PI * 2,
+                    vRot: (Math.random() - 0.5) * 0.12,
+                    flipPhase: Math.random() * Math.PI * 2,
+                    flipSpeed: Math.random() * 0.09 + 0.04,
+                    swayFreq: Math.random() * 0.03 + 0.015,
+                    swayAmp: Math.random() * 1.4 + 0.5,
+                    type: Math.random() > 0.78 ? 'goldPetal' : 'crimsonPetal',
+                    alpha: 1
+                });
+            }
+        }
+
+        // Lluvia masiva desde el cielo: Rosas completas, pétalos aterciopelados y flores doradas
+        function spawnFlowerShower(amount = 85) {
+            for (let i = 0; i < amount; i++) {
+                const rand = Math.random();
+                let type = 'crimsonPetal';
+                if (rand > 0.84) type = 'fullRose';
+                else if (rand > 0.65) type = 'goldFlower';
+
+                fallingRosesAndPetals.push({
+                    x: Math.random() * W,
+                    y: -30 - Math.random() * H * 0.65,
+                    vx: (Math.random() - 0.5) * 1.4,
+                    vy: Math.random() * 2.2 + 1.3,
+                    gravity: 0.008,
+                    size: type === 'fullRose' ? (Math.random() * 9 + 13) : (Math.random() * 9 + 8),
+                    rot: Math.random() * Math.PI * 2,
+                    vRot: (Math.random() - 0.5) * 0.06,
+                    flipPhase: Math.random() * Math.PI * 2,
+                    flipSpeed: Math.random() * 0.07 + 0.03,
+                    swayFreq: Math.random() * 0.025 + 0.01,
+                    swayAmp: Math.random() * 1.8 + 0.7,
+                    type,
+                    alpha: 1
+                });
+            }
+        }
+
+        // Dibujar pétalo aterciopelado con efecto de rotación 3D
+        function drawVelvetPetal(ctx, item) {
+            ctx.save();
+            ctx.translate(item.x, item.y);
+            ctx.rotate(item.rot);
+            const scaleY = Math.max(0.25, Math.abs(Math.cos(item.flipPhase)));
+            ctx.scale(1, scaleY);
+            ctx.globalAlpha = Math.max(0, item.alpha);
+
+            const s = item.size;
+            ctx.beginPath();
+            ctx.moveTo(0, -s);
+            ctx.bezierCurveTo(s * 0.95, -s * 0.5, s * 0.85, s * 0.7, 0, s);
+            ctx.bezierCurveTo(-s * 0.85, s * 0.7, -s * 0.95, -s * 0.5, 0, -s);
+
+            const grad = ctx.createLinearGradient(-s, -s, s, s);
+            if (item.type === 'goldPetal' || item.type === 'goldFlower') {
+                grad.addColorStop(0, '#ffe29a');
+                grad.addColorStop(0.5, '#f3c669');
+                grad.addColorStop(1, '#b87d1e');
+            } else {
+                grad.addColorStop(0, '#ff3366');
+                grad.addColorStop(0.45, '#c90032');
+                grad.addColorStop(1, '#590016');
+            }
+            ctx.fillStyle = grad;
+            ctx.fill();
+            ctx.restore();
+        }
+
+        // Dibujar rosa carmesí completa estilizada
+        function drawFullRose(ctx, item) {
+            ctx.save();
+            ctx.translate(item.x, item.y);
+            ctx.rotate(item.rot);
+            ctx.globalAlpha = Math.max(0, item.alpha);
+            const r = item.size * 0.68;
+
+            // Pétalos exteriores
+            for (let i = 0; i < 5; i++) {
+                ctx.save();
+                ctx.rotate((Math.PI * 2 * i) / 5);
+                ctx.beginPath();
+                ctx.arc(0, -r * 0.42, r * 0.62, 0, Math.PI * 2);
+                ctx.fillStyle = i % 2 === 0 ? '#a80028' : '#d60f3f';
+                ctx.fill();
+                ctx.restore();
+            }
+
+            // Capullo interior iluminado
+            ctx.beginPath();
+            ctx.arc(0, 0, r * 0.55, 0, Math.PI * 2);
+            ctx.fillStyle = '#ff4775';
+            ctx.fill();
+
+            // Espiral dorada/carmesí central
+            ctx.beginPath();
+            ctx.arc(0, 0, r * 0.25, 0, Math.PI * 1.6);
+            ctx.strokeStyle = '#ffe29a';
+            ctx.lineWidth = 1.4;
+            ctx.stroke();
+
+            ctx.restore();
+        }
+
+        function animateScene() {
+            ctx.clearRect(0, 0, W, H);
+
+            // 1. Estrellas y constelaciones reactivas
+            stars.forEach(s => {
+                s.phase += s.speed;
+                const alpha = 0.22 + Math.abs(Math.sin(s.phase)) * 0.78;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = s.gold ? `rgba(255, 226, 154, ${alpha})` : `rgba(255, 235, 240, ${alpha})`;
+                ctx.fill();
+
+                if (pointer.x !== null && pointer.y !== null) {
+                    const dx = s.x - pointer.x;
+                    const dy = s.y - pointer.y;
+                    const d = Math.sqrt(dx * dx + dy * dy);
+                    if (d < 140) {
+                        ctx.beginPath();
+                        ctx.moveTo(s.x, s.y);
+                        ctx.lineTo(pointer.x, pointer.y);
+                        ctx.strokeStyle = `rgba(243, 198, 105, ${(1 - d / 140) * 0.45})`;
+                        ctx.lineWidth = 0.85;
+                        ctx.stroke();
+                    }
+                }
+            });
+
+            // 2. Estrellas fugaces ocasionales
+            if (Math.random() < 0.008 && shootingStars.length < 2) {
+                shootingStars.push({
+                    x: Math.random() * W * 0.85,
+                    y: Math.random() * H * 0.35,
+                    len: Math.random() * 100 + 60,
+                    speed: Math.random() * 8 + 7,
+                    alpha: 1
+                });
+            }
+            for (let i = shootingStars.length - 1; i >= 0; i--) {
+                const st = shootingStars[i];
+                st.x += st.speed;
+                st.y += st.speed * 0.55;
+                st.alpha -= 0.015;
+                const g = ctx.createLinearGradient(st.x, st.y, st.x - st.len, st.y - st.len * 0.55);
+                g.addColorStop(0, `rgba(255, 226, 154, ${st.alpha})`);
+                g.addColorStop(1, 'rgba(230, 25, 75, 0)');
+                ctx.beginPath();
+                ctx.moveTo(st.x, st.y);
+                ctx.lineTo(st.x - st.len, st.y - st.len * 0.55);
+                ctx.strokeStyle = g;
+                ctx.lineWidth = 2;
+                ctx.stroke();
+                if (st.alpha <= 0) shootingStars.splice(i, 1);
+            }
+
+            // 3. Partículas de fuegos artificiales
+            for (let i = fireworkParticles.length - 1; i >= 0; i--) {
+                const p = fireworkParticles[i];
+                p.vx *= 0.965;
+                p.vy *= 0.965;
+                p.vy += 0.028;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= p.decay;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.globalAlpha = Math.max(0, p.alpha);
+                ctx.fill();
+                ctx.globalAlpha = 1;
+
+                if (p.alpha <= 0) fireworkParticles.splice(i, 1);
+            }
+
+            // 4. Lluvia continua si el clímax está activo
+            if (continuousStormActive && fallingRosesAndPetals.length < 150 && Math.random() < 0.45) {
+                spawnFlowerShower(2);
+            }
+
+            // 5. Renderizado de Rosas y Pétalos en caída
+            for (let i = fallingRosesAndPetals.length - 1; i >= 0; i--) {
+                const item = fallingRosesAndPetals[i];
+                item.vy += item.gravity;
+                item.x += item.vx + Math.sin(item.y * item.swayFreq) * item.swayAmp;
+                item.y += item.vy;
+                item.rot += item.vRot;
+                item.flipPhase += item.flipSpeed;
+
+                if (item.y > H - 65) item.alpha -= 0.022;
+
+                if (item.type === 'fullRose') {
+                    drawFullRose(ctx, item);
+                } else {
+                    drawVelvetPetal(ctx, item);
+                }
+
+                if (item.alpha <= 0 || item.y > H + 35) {
+                    fallingRosesAndPetals.splice(i, 1);
+                }
+            }
+
+            requestAnimationFrame(animateScene);
+        }
+
+        // Eventos táctiles y de cursor
+        window.addEventListener('resize', resizeCanvas);
+        window.addEventListener('mousemove', e => {
+            pointer.x = e.clientX;
+            pointer.y = e.clientY;
+        });
+        window.addEventListener('touchmove', e => {
+            if (e.touches.length > 0) {
+                pointer.x = e.touches[0].clientX;
+                pointer.y = e.touches[0].clientY;
+            }
+        }, { passive: true });
+
+        document.addEventListener('click', e => {
+            if (e.target.closest('button') || e.target.closest('.luxury-card-wrapper') || e.target.closest('#customModal')) return;
+            spawnHeartFirework(e.clientX, e.clientY, 0.9);
+            spawnPetalBurst(e.clientX, e.clientY, 18);
+            galaAudio.playSparkleChime();
+        });
+
+        /**
+         * ============================================================================
+         * 3. EFECTO TILT 3D EN TARJETAS + FLIP CON RÁFAGA DE PÉTALOS
+         * ============================================================================
+         */
+        document.querySelectorAll('.luxury-card-wrapper').forEach(wrapper => {
+            const tiltEl = wrapper.querySelector('.luxury-card-tilt');
+            wrapper.addEventListener('mousemove', e => {
+                const rect = wrapper.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                tiltEl.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 16}deg)`;
+            });
+            wrapper.addEventListener('mouseleave', () => {
+                tiltEl.style.transform = 'rotateY(0deg) rotateX(0deg)';
+            });
+        });
+
+        function handleCardFlip(cardWrapper) {
+            cardWrapper.classList.toggle('flipped');
+            const rect = cardWrapper.getBoundingClientRect();
+            const cx = rect.left + rect.width / 2;
+            const cy = rect.top + rect.height / 2;
+            spawnPetalBurst(cx, cy, 24);
+            galaAudio.playSparkleChime();
+        }
+
+        /**
+         * ============================================================================
+         * 4. APERTURA DE SELLO "A.V.", VELAS DEL PASTEL Y CLÍMAX DE LLUVIA DE FLORES
+         * ============================================================================
+         */
+        const introCurtain = document.getElementById('introCurtain');
+        const unsealEnvelopeBtn = document.getElementById('unsealEnvelopeBtn');
+        const audioToggleBtn = document.getElementById('audioToggleBtn');
+        const audioIcon = document.getElementById('audioIcon');
+        const audioLabel = document.getElementById('audioLabel');
+
+        unsealEnvelopeBtn.addEventListener('click', () => {
+            introCurtain.classList.add('unsealed');
+            galaAudio.start();
+            audioIcon.textContent = '🎶';
+            audioLabel.textContent = 'Sonando';
+
+            // Bienvenida apoteósica
+            spawnGoldenCrownFirework(W * 0.5, H * 0.24, 1.2);
+            spawnHeartFirework(W * 0.28, H * 0.34, 1.0);
+            spawnHeartFirework(W * 0.72, H * 0.34, 1.0);
+            spawnFlowerShower(65);
+        });
+
+        audioToggleBtn.addEventListener('click', () => {
+            if (!galaAudio.isPlaying) {
+                galaAudio.start();
+                audioIcon.textContent = '🎶';
+                audioLabel.textContent = 'Sonando';
+                showToast('Composición romántica activada', '🎼');
+            } else {
+                galaAudio.stop();
+                audioIcon.textContent = '🔇';
+                audioLabel.textContent = 'Silencio';
+            }
+        });
+
+        // Función maestra del Gran Final ("El Clímax")
+        function triggerGrandFlowerClimax(scrollToLetter = false) {
+            continuousStormActive = true;
+            spawnFlowerShower(140);
+            galaAudio.playSparkleChime();
+
+            // Coreografía de fuegos artificiales en corazón y corona dorada
+            spawnGoldenCrownFirework(W * 0.5, H * 0.22, 1.3);
+            setTimeout(() => spawnHeartFirework(W * 0.24, H * 0.32, 1.15), 350);
+            setTimeout(() => spawnHeartFirework(W * 0.76, H * 0.32, 1.15), 700);
+            setTimeout(() => spawnHeartFirework(W * 0.5, H * 0.28, 1.35), 1100);
+            setTimeout(() => spawnFlowerShower(95), 1400);
+
+            if (scrollToLetter) {
+                setTimeout(() => {
+                    document.getElementById('grandFinaleSection').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 950);
+            }
+        }
+
+        document.getElementById('heroFlowerShowerBtn').addEventListener('click', () => {
+            triggerGrandFlowerClimax(false);
+            showToast('¡Lluvia de rosas y oro para Alina Valeriano!', '🌹');
+        });
+
+        document.getElementById('climaxRoseStormBtn').addEventListener('click', () => {
+            triggerGrandFlowerClimax(false);
+            showToast('¡Todas las flores del mundo para ti, Alina!', '👑');
+        });
+
+        // Ritual de soplar las velas del pastel
+        let candlesLit = true;
+        const blowCandlesBtn = document.getElementById('blowCandlesBtn');
+        const blowBtnIcon = document.getElementById('blowBtnIcon');
+        const blowBtnLabel = document.getElementById('blowBtnLabel');
+        const candleSubtext = document.getElementById('candleSubtext');
+        const flames = document.querySelectorAll('.candle-flame');
+        const smokes = document.querySelectorAll('.candle-smoke');
+
+        blowCandlesBtn.addEventListener('click', () => {
+            if (candlesLit) {
+                candlesLit = false;
+                flames.forEach(f => f.classList.add('extinguished'));
+                smokes.forEach(s => {
+                    s.classList.remove('rising');
+                    void s.offsetWidth;
+                    s.classList.add('rising');
+                });
+
+                blowBtnIcon.textContent = '👑';
+                blowBtnLabel.textContent = '¡Deseo cumplido! Encender de nuevo';
+                candleSubtext.textContent = 'Que cada deseo tuyo se haga realidad, Alina ✨';
+
+                triggerGrandFlowerClimax(true);
+                showToast('¡Feliz Cumpleaños, Alina Valeriano! 🌹✨', '🥂');
+            } else {
+                candlesLit = true;
+                flames.forEach(f => f.classList.remove('extinguished'));
+                smokes.forEach(s => s.classList.remove('rising'));
+                blowBtnIcon.textContent = '🌬️';
+                blowBtnLabel.textContent = 'Pide un deseo y sopla las velas';
+                candleSubtext.textContent = 'Al apagarlas comienza tu espectáculo final ✨';
+            }
+        });
+
+        // Revelación progresiva de los párrafos de la carta final
+        const letterObserver = new IntersectionObserver(entries => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('revealed'), i * 260);
+                }
+            });
+        }, { threshold: 0.18 });
+
+        document.querySelectorAll('.letter-line').forEach(line => letterObserver.observe(line));
+
+        /**
+         * ============================================================================
+         * 5. PERSONALIZACIÓN DE FIRMA & DESCARGA DE ARCHIVO LISTO PARA ENVIAR
+         * ============================================================================
+         */
+        const customModal = document.getElementById('customModal');
+        const openCustomModalBtn = document.getElementById('openCustomModalBtn');
+        const inlineSignatureTrigger = document.getElementById('inlineSignatureTrigger');
+        const closeCustomModalBtn = document.getElementById('closeCustomModalBtn');
+        const signatureInput = document.getElementById('signatureInput');
+        const signatureDisplay = document.getElementById('signatureDisplay');
+        const saveSignatureBtn = document.getElementById('saveSignatureBtn');
+        const downloadHtmlBtn = document.getElementById('downloadHtmlBtn');
+
+        function openModal() {
+            customModal.classList.remove('hidden');
+            customModal.classList.add('flex');
+        }
+        function closeModal() {
+            customModal.classList.add('hidden');
+            customModal.classList.remove('flex');
+        }
+
+        openCustomModalBtn.addEventListener('click', openModal);
+        inlineSignatureTrigger.addEventListener('click', openModal);
+        closeCustomModalBtn.addEventListener('click', closeModal);
+        customModal.addEventListener('click', e => {
+            if (e.target === customModal) closeModal();
+        });
+
+        saveSignatureBtn.addEventListener('click', () => {
+            const val = signatureInput.value.trim();
+            if (val) {
+                signatureDisplay.textContent = val;
+                showToast('Firma actualizada con éxito', '✍️');
+                closeModal();
+            }
+        });
+
+        downloadHtmlBtn.addEventListener('click', () => {
+            const val = signatureInput.value.trim() || 'De alguien que admira cada detalle de ti';
+            signatureDisplay.textContent = val;
+            signatureInput.setAttribute('value', val);
+
+            // Clonar el documento limpio con la firma guardada y el sobre cerrado
+            const cloneDoc = document.documentElement.cloneNode(true);
+            const cloneCurtain = cloneDoc.querySelector('#introCurtain');
+            if (cloneCurtain) cloneCurtain.classList.remove('unsealed');
+            const cloneModal = cloneDoc.querySelector('#customModal');
+            if (cloneModal) {
+                cloneModal.classList.add('hidden');
+                cloneModal.classList.remove('flex');
+            }
+
+            const finalHtml = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+            const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Para_Alina_Valeriano.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast('Archivo Para_Alina_Valeriano.html descargado', '📥');
+            closeModal();
+        });
+
+        // Toast Helper
+        let toastTimeout;
+        function showToast(text, emoji = '🌹') {
+            const banner = document.getElementById('toastBanner');
+            document.getElementById('toastText').textContent = text;
+            document.getElementById('toastEmoji').textContent = emoji;
+            banner.classList.remove('opacity-0', '-translate-y-2');
+            banner.classList.add('opacity-100', 'translate-y-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                banner.classList.remove('opacity-100', 'translate-y-0');
+                banner.classList.add('opacity-0', '-translate-y-2');
+            }, 3400);
+        }
+
+        // Inicialización al cargar
+        window.onload = function () {
+            resizeCanvas();
+            animateScene();
+        };
+    </script>
+</body>
+</html>
